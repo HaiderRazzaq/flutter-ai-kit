@@ -1,0 +1,7 @@
+{
+  "FLAVOR": "__FLAVOR__",
+  "APP_SCHEME": "__APP_SCHEME__",
+  "APP_DOMAIN": "__APP_DOMAIN__",
+  "SENTRY_DSN": "",
+  "CERT_PINS": ""
+}
